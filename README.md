@@ -1,16 +1,22 @@
-## Hi there 👋
+# Xinying Watches
 
-<!--
-**xinyingwatches/xinyingwatches** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**OEM & Private Label Mechanical Watches | GA2100/GM2100/DW6900 Mod Cases, Straps & Parts – In Stock Wholesale**
 
-Here are some ideas to get you started:
+Based in Dongguan, China, Xinying Watches works with watch brands, distributors and modding retailers worldwide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## OEM & Private Label Mechanical Watches
+
+- OEM / private label mechanical watches, MOQ 300 pcs, mixed colors accepted
+- Sampling: 40–45 days
+- Production: 60–70 days
+
+## Mod Cases, Straps & Parts – In Stock Wholesale
+
+- GA2100 / GM2100 / DW6900 mod cases, straps and parts in stock for wholesale
+- Bulk orders welcome — volume pricing negotiable, please contact us for a quote
+
+## Contact
+
+- Email: sunnysun@xinyingwatches.com
+- WhatsApp: +86 15999807287
+- Website: https://www.xinyingwatches.com
